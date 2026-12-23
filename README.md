@@ -2,7 +2,14 @@
 
 饱饱影视（BaoPlay）是一个桌面影视客户端：用你自己准备的订阅源，在一个界面里浏览、搜索、收藏和播放。软件本身不提供任何影视内容。目前以 macOS 为主要支持平台，同时提供 Windows x64 安装包（初步支持）。
 
-当前发布版本：**1.2.8**
+当前发布版本：**1.2.9**
+
+## 1.2.9 更新
+
+- **iPad 与触屏体验**：接入 MobileVLCKit / VLCKit 播放后端，支持触屏播放控件与安全区适配；支持字幕字体、字号、颜色与位置设置并持久保存；完善离线下载与本地播放；修复历史与收藏页触屏首次点击只显示删除按钮的问题。
+- **字幕与续播**：字幕延迟支持手动输入（±60 秒），并按集记忆字幕与延迟；修复历史续播换集及 Jar 源短 ID 无法打开的问题。
+- **详情页海报**：支持手动搜索海报并同步剧照与剧集 Logo。
+- **CI 修复**：格式化 Rust 代码并修复 clippy 警告，确保检查通过。
 
 ## 1.2.8 更新
 
@@ -62,11 +69,12 @@
 
 | 机器 | 下载 |
 |---|---|
-| Apple Silicon（M1 / M2 / M3 / M4） | `BaoPlay_1.2.8_aarch64.dmg` |
-| Intel | `BaoPlay_1.2.8_x86_64.dmg` |
-| Windows x64 | `BaoPlay_1.2.8_x86_64-setup.exe` |
+| Apple Silicon（M1 / M2 / M3 / M4） | `BaoPlay_1.2.9_aarch64.dmg` |
+| Intel | `BaoPlay_1.2.9_x86_64.dmg` |
+| Windows x64 | `BaoPlay_1.2.9_x86_64-setup.exe` |
+| iPad（iPadOS 15+，arm64） | `BaoPlay_1.2.9_ipados_arm64.ipa`（未签名，需自签安装） |
 
-> Windows 版为初步支持，尚未在 Windows 实机验证；macOS 仍是主要开发与验证平台。
+> Windows 版为初步支持，尚未在 Windows 实机验证；macOS 仍是主要开发与验证平台。iPad 版 IPA 未签名，需使用自己的 Apple ID 通过 Xcode / AltStore / Sideloadly 等方式自签安装。
 
 安装：打开 dmg，把「饱饱影视」拖进「应用程序」，然后从「应用程序」启动。
 
